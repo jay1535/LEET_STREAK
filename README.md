@@ -73,6 +73,7 @@ If you contribute, please make sure to:
 | ------- |
 | [0029-divide-two-integers](https://github.com/jay1535/LEET_STREAK/tree/master/0029-divide-two-integers) |
 | [0202-happy-number](https://github.com/jay1535/LEET_STREAK/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/jay1535/LEET_STREAK/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/jay1535/LEET_STREAK/tree/master/0836-rectangle-overlap) |
 | [1140-stone-game-ii](https://github.com/jay1535/LEET_STREAK/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/jay1535/LEET_STREAK/tree/master/1510-stone-game-iv) |
@@ -513,4 +514,8 @@ If you contribute, please make sure to:
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/jay1535/LEET_STREAK/tree/master/0836-rectangle-overlap) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/jay1535/LEET_STREAK/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
