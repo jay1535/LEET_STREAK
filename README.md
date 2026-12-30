@@ -125,6 +125,7 @@ If you contribute, please make sure to:
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jay1535/LEET_STREAK/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/jay1535/LEET_STREAK/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/jay1535/LEET_STREAK/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay1535/LEET_STREAK/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/jay1535/LEET_STREAK/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/jay1535/LEET_STREAK/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/jay1535/LEET_STREAK/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -195,6 +196,7 @@ If you contribute, please make sure to:
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jay1535/LEET_STREAK/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/jay1535/LEET_STREAK/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/jay1535/LEET_STREAK/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay1535/LEET_STREAK/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/jay1535/LEET_STREAK/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/jay1535/LEET_STREAK/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/jay1535/LEET_STREAK/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -338,6 +340,7 @@ If you contribute, please make sure to:
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/jay1535/LEET_STREAK/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/jay1535/LEET_STREAK/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jay1535/LEET_STREAK/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay1535/LEET_STREAK/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/jay1535/LEET_STREAK/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/jay1535/LEET_STREAK/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/jay1535/LEET_STREAK/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -424,6 +427,7 @@ If you contribute, please make sure to:
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/jay1535/LEET_STREAK/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/jay1535/LEET_STREAK/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/jay1535/LEET_STREAK/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/jay1535/LEET_STREAK/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
 |  |
