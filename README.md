@@ -173,6 +173,7 @@ If you contribute, please make sure to:
 | [0075-sort-colors](https://github.com/jay1535/LEET_STREAK/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/jay1535/LEET_STREAK/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/jay1535/LEET_STREAK/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/jay1535/LEET_STREAK/tree/master/0287-find-the-duplicate-number) |
 | [0525-contiguous-array](https://github.com/jay1535/LEET_STREAK/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jay1535/LEET_STREAK/tree/master/0560-subarray-sum-equals-k) |
@@ -240,6 +241,7 @@ If you contribute, please make sure to:
 | [0016-3sum-closest](https://github.com/jay1535/LEET_STREAK/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/jay1535/LEET_STREAK/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/jay1535/LEET_STREAK/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0229-majority-element-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/jay1535/LEET_STREAK/tree/master/0977-squares-of-a-sorted-array) |
 | [1096-brace-expansion-ii](https://github.com/jay1535/LEET_STREAK/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/jay1535/LEET_STREAK/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -330,6 +332,7 @@ If you contribute, please make sure to:
 | [0141-linked-list-cycle](https://github.com/jay1535/LEET_STREAK/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/jay1535/LEET_STREAK/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/jay1535/LEET_STREAK/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/jay1535/LEET_STREAK/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/jay1535/LEET_STREAK/tree/master/0560-subarray-sum-equals-k) |
@@ -426,6 +429,7 @@ If you contribute, please make sure to:
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/jay1535/LEET_STREAK/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/jay1535/LEET_STREAK/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/jay1535/LEET_STREAK/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -531,4 +535,8 @@ If you contribute, please make sure to:
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/jay1535/LEET_STREAK/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/jay1535/LEET_STREAK/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
