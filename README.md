@@ -260,6 +260,7 @@ If you contribute, please make sure to:
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jay1535/LEET_STREAK/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/jay1535/LEET_STREAK/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/jay1535/LEET_STREAK/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/jay1535/LEET_STREAK/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/jay1535/LEET_STREAK/tree/master/1004-max-consecutive-ones-iii) |
@@ -526,4 +527,8 @@ If you contribute, please make sure to:
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/jay1535/LEET_STREAK/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jay1535/LEET_STREAK/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
